@@ -1,0 +1,92 @@
+/* AppBar styling */
+.navbar {
+  background-color: #000000 !important; /* MUI color override */
+}
+
+/* Toolbar layout */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.MuiMenuItem-root {
+  font-weight: 500 !important;
+}
+
+.MuiMenuItem-root svg {
+  color: #1976d2; /* لون افتراضي للأيقونات */
+}
+
+.MuiMenuItem-root:last-child svg {
+  color: red; /* لون Logout */
+}
+
+/* Logo */
+.logo {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Desktop nav */
+.desktop-nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* Buttons */
+.nav-button {
+  color: white !important;
+  font-weight: 500 !important;
+  text-transform: none !important; /* Keep original case */
+}
+
+/* Welcome text */
+.welcome {
+  font-weight: bold !important;
+  font-size: 1.5rem !important;
+  color: #ffeb3b !important; /* أصفر بارز */
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
+}
+/* Welcome chip */
+.welcome-chip {
+  font-weight: bold !important;
+  font-size: 1.5rem !important;
+  margin-right: 15px !important;
+  background-color: #ffeb3b !important; /* أصفر */
+  color: #333 !important; /* لون النص */
+  padding: 0 8px !important;
+}
+
+.hello-btn {
+  font-weight: bold !important;
+  color: #ffeb3b !important; /* أصفر بارز */
+  text-transform: none !important; /* خليه يفضل Hello مش كابيتال كله */
+}
+
+/* Mobile menu icon (hidden on desktop) */
+.menu-icon {
+  color: white !important;
+  display: none !important;
+}
+
+/* Drawer */
+.mobile-drawer .MuiPaper-root {
+  width: 220px;
+  padding: 10px;
+}
+
+/* Responsive: show hamburger only on small screens */
+@media (max-width: 768px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block !important;
+  }
+}

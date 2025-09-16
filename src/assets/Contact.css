@@ -1,0 +1,124 @@
+/* 🌟 Contact Section */
+#contact {
+  padding: 4rem 1rem;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+  min-height: 10vh;
+}
+
+/* 🔲 Container */
+.contact-container {
+  max-width: 700px;
+  width: 80%;
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  border: 1px solid #eee;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+/* 📝 Title */
+.contact-title {
+  font-size: 2.2rem;
+  text-align: center;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.contact-title span {
+  color: #ff8c42;
+}
+
+/* 📄 Subtitle */
+.contact-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* 📬 Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Inputs & Textarea */
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 95%;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  background-color: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #ff8c42;
+  box-shadow: 0 0 12px rgba(255, 140, 66, 0.3);
+  background-color: #fff;
+}
+
+/* 🚀 Button */
+.form-btn-container {
+  display: flex;
+  justify-content: center;
+}
+
+.form-btn-container button {
+  background: linear-gradient(90deg, #ff8c42, #ffd600);
+  color: #fff;
+  padding: 0.9rem 2.2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-btn-container button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 140, 66, 0.4);
+}
+
+/* ✨ Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .contact-container {
+    padding: 1.5rem;
+  }
+  .contact-title {
+    font-size: 1.8rem;
+  }
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.95rem;
+  }
+}

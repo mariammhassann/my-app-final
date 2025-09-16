@@ -1,0 +1,86 @@
+/* Footer container */
+.footer {
+    background-color: #000000; 
+    color: #e5e7eb; 
+    padding: 1.5rem 1rem;
+    position: fixed;     
+    bottom: 0;            
+    left: 0;
+    width: 100%;          
+    font-family: Arial, sans-serif;
+    z-index: 1000;       
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+}
+
+/* Footer inner container */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-text {
+    font-size: 0.9rem;
+}
+
+.footer-link {
+    color: #e5e7eb;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: #f59e0b; /* yellow-400 */
+    text-decoration: underline;
+}
+
+.footer-nav {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-nav li a {
+    font-size: 0.9rem;
+}
+
+.footer-social {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer-social a {
+    color: #e5e7eb;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: #3b82f6; /* blue-500 for LinkedIn example */
+}
+
+/* Back to top button */
+.back-to-top {
+    position: fixed;
+    bottom: 7rem;   /* فوق الفوتر بمقدار */
+    right: 2rem;
+    background-color: #ec9a00; /* yellow-400 */
+    color: #000;
+    border: none;
+    padding: 0.75rem 1rem;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.back-to-top:hover {
+    transform: scale(1.1);
+}
